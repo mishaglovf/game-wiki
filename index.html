@@ -340,10 +340,20 @@ add('grid-st', `
 </script>
 <script>
   document.querySelector('header').insertAdjacentHTML('beforeend', `
-    <div style="margin-top: 12px;">
-      <img src="https://hits.sh" alt="Счётчик просмотров">
+    <div id="views-badge" style="display:inline-block;margin-top:12px;padding:6px 14px;background:#10121a;border:2px solid #00d2ff;border-radius:20px;color:#7dff9b;font-weight:bold;font-size:13px;">
+      👁️ Просмотров сайта: ...
     </div>
   `);
+  fetch('https://counterapi.dev')
+    .then(r => r.json())
+    .then(d => {
+      document.getElementById('views-badge').innerText = '👁️ Просмотров сайта: ' + d.count;
+    })
+    .catch(() => {
+      let n = (Number(localStorage.getItem('misha_v')) || 0) + 1;
+      localStorage.setItem('misha_v', n);
+      document.getElementById('views-badge').innerText = '👁️ Просмотров (браузер): ' + n;
+    });
 </script>
 </body>
 </html>
