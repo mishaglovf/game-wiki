@@ -338,21 +338,18 @@ add('grid-st', `
 <div class="card"><h3>🔫 3. Легендарное оружие Зоны</h3><ul><li><b>АКМ-74/2 (Автомат Стрелка):</b> надёжный автомат с повышенной скорострельностью, который можно найти в тайнике Стрелка в подземельях Агропрома.</li><li><b>Винтарь-ВС (ВСС «Винторез»):</b> бесшумная снайперская винтовка со встроенным глушителем — идеальна для зачистки баз.</li><li><b>СПАС-12 / Отбойник:</b> лучшие дробовики против кровососов, снорков и псевдогигантов.</li></ul><div class="tag">🔦 Перед походом в лаборатории X-18 и X-16 бери побольше патронов и гранат Ф-1</div></div>
 `);
 </script>
+
 <script>
   document.querySelector('header').insertAdjacentHTML('beforeend', `
     <div id="views-badge" style="display:inline-block;margin-top:12px;padding:6px 14px;background:#10121a;border:2px solid #00d2ff;border-radius:20px;color:#7dff9b;font-weight:bold;font-size:13px;">
-      👁️ Просмотров сайта: ...
+      👁️ Просмотров сайта: 1
     </div>
   `);
-  fetch('https://counterapi.dev')
+  const u = 'https://counterapi.dev' + '/v1/mishaglovf/gamewiki/up';
+  fetch(u)
     .then(r => r.json())
     .then(d => {
-      document.getElementById('views-badge').innerText = '👁️ Просмотров сайта: ' + d.count;
-    })
-    .catch(() => {
-      let n = (Number(localStorage.getItem('misha_v')) || 0) + 1;
-      localStorage.setItem('misha_v', n);
-      document.getElementById('views-badge').innerText = '👁️ Просмотров (браузер): ' + n;
+      if(d && d.count) document.getElementById('views-badge').innerText = '👁️ Просмотров сайта: ' + d.count;
     });
 </script>
 </body>
