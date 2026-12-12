@@ -327,31 +327,20 @@ add('grid-bm', `
 `);
 </script>
 
-<script>
-if(!document.getElementById('st')){
-  document.querySelector('.menu').insertAdjacentHTML('beforeend',`<button onclick="openS('st')">☢️ S.T.A.L.K.E.R.</button>`);
-  document.body.insertAdjacentHTML('beforeend',`<div id="st" class="sec"><h2>☢️ S.T.A.L.K.E.R. — Зона, артефакты и мутанты</h2><div class="grid" id="grid-st"></div></div>`);
-}
-add('grid-st', `
-<div class="card"><h3>☢️ 1. Чернобыльская Зона Отчуждения</h3><p>После второго взрыва на ЧАЭС вокруг станции появилась Зона со смертельными аномалиями, мутантами и ценными <b>артефактами</b>. Сталкеры-одиночки, группировки «Долг», «Свобода», «Монолит» и бандиты сражаются за хабар и путь к центру Зоны.</p><div class="tag">🔩 Болты — лучший друг сталкера: кидай их перед собой, чтобы проверять аномалии!</div></div>
-<div class="card"><h3>👹 2. Опасные мутанты и артефакты</h3><ul><li><b>Кровосос:</b> становится невидимым при атаке (видны только светящиеся глаза) — бей из дробовика в упор!</li><li><b>Контролёр:</b> бьёт пси-ударом на расстоянии — прячься за укрытие и стреляй из-за угла.</li><li><b>Артефакты («Медуза», «Золотая рыбка», «Батарейка»):</b> дают защиту от пуль и выносливость, но многие фонят радиацией — носи их в контейнерах или с артефактом на вывод радиации.</li></ul><div class="tag">💊 Всегда держи в рюкзаке аптечки, бинты и антирад</div></div>
-<div class="card"><h3>🔫 3. Легендарное оружие Зоны</h3><ul><li><b>АКМ-74/2 (Автомат Стрелка):</b> надёжный автомат с повышенной скорострельностью, который можно найти в тайнике Стрелка в подземельях Агропрома.</li><li><b>Винтарь-ВС (ВСС «Винторез»):</b> бесшумная снайперская винтовка со встроенным глушителем — идеальна для зачистки баз.</li><li><b>СПАС-12 / Отбойник:</b> лучшие дробовики против кровососов, снорков и псевдогигантов.</li></ul><div class="tag">🔦 Перед походом в лаборатории X-18 и X-16 бери побольше патронов и гранат Ф-1</div></div>
-`);
-</script>
+<!-- Yandex.Metrika counter -->
+<script type="text/javascript">
+    (function(m,e,t,r,i,k,a){
+        m[i]=m[i]||function(){(m[i].a=m[i].a||[]).push(arguments)};
+        m[i].l=1*new Date();
+        for (var j = 0; j < document.scripts.length; j++) {if (document.scripts[j].src === r) { return; }}
+        k=e.createElement(t),a=e.getElementsByTagName(t)[0],k.async=1,k.src=r,a.parentNode.insertBefore(k,a)
+    })(window, document,'script','https://mc.yandex.ru/metrika/tag.js?id=115046421', 'ym');
 
-<script>
-  document.querySelector('header').insertAdjacentHTML('beforeend', `
-    <div id="views-badge" style="display:inline-block;margin-top:12px;padding:6px 14px;background:#10121a;border:2px solid #00d2ff;border-radius:20px;color:#7dff9b;font-weight:bold;font-size:13px;">
-      👁️ Просмотров сайта: 1
-    </div>
-  `);
-  const u = 'https://counterapi.dev' + '/v1/mishaglovf/gamewiki/up';
-  fetch(u)
-    .then(r => r.json())
-    .then(d => {
-      if(d && d.count) document.getElementById('views-badge').innerText = '👁️ Просмотров сайта: ' + d.count;
-    });
+    ym(115046421, 'init', {ssr:true, webvisor:true, clickmap:true, ecommerce:"dataLayer", referrer: document.referrer, url: location.href, accurateTrackBounce:true, trackLinks:true});
 </script>
+<noscript><div><img src="https://mc.yandex.ru/watch/115046421" style="position:absolute; left:-9999px;" alt="" /></div></noscript>
+<!-- /Yandex.Metrika counter -->
+
 </body>
 </html>
 
